@@ -1,0 +1,9 @@
+.git
+.cursor
+tests
+agent-tools
+agent-transcripts
+*.db
+*.exe
+*.log
+
